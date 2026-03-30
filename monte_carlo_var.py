@@ -19,13 +19,13 @@ import matplotlib.pyplot as plt
 # portfolio
 
 portfolio = {
-    "Technology": ["MSFT", "AAPL", "NVDA", "GOOG"],
-    "Communication Services": ["META", "NFLX", "DIS", "CMCSA"],
-    "Energy & Utilities": ["XOM", "CVX", "NEE", "DUK"],
-    "Consumer": ["AMZN", "TSLA", "PG", "KO"],
-    "Healthcare": ["PFE", "ARDT", "BSX", "EXEL", "CNC", "ISRG"],
-    "Financials": ["HOOD", "AXP", "JPM", "WFC", "C", "APO", "SOFI"],
-    "Industrials": ["AMAT", "TSM", "LUV", "EQIX", "SHEL"]
+    "Technology": ["AAPL", "NVDA", "GOOG"],
+    "Communication Services": ["META", "NFLX","CMCSA"],
+    "Energy & Utilities": ["XOM","NEE", "DUK"],
+    "Consumer": ["AMZN", "TSLA", "PG"],
+    "Healthcare": ["PFE", "ARDT", "EXEL", "CNC", "ISRG"],
+    "Financials": ["HOOD", "AXP", "JPM", "WFC", "APO", "SOFI"],
+    "Industrials": ["AMAT", "TSM", "EQIX", "SHEL"]
 }
 
 # Flatten ticker list
